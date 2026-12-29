@@ -1,6 +1,6 @@
 # Music On LAN — Manuel utilisateur
 
-Version 0.9.6 · Android TV
+Version 0.9.9 · Android TV
 
 Music On LAN transforme votre TV ou votre boîtier Android TV en lecteur de votre serveur Music Assistant :
 elle joue la musique, affiche la pochette et les paroles, et pilote vos lumières Home Assistant.
@@ -99,7 +99,9 @@ L’appairage se fait une seule fois par serveur :
 
 **Réinitialiser la configuration** conserve l’appairage. **Désinstaller l’application**, ou effacer ses données dans les paramètres d’Android, supprime la clé et l’identité du lecteur : la TV apparaît ensuite dans Music Assistant comme un nouveau lecteur, sans appairage. Vous pouvez l’appairer de nouveau et retirer l’ancien lecteur de Music Assistant.
 
-Si la TV perd seulement sa clé, Music Assistant refuse de jouer sur ce lecteur. Refaites alors l’appairage, ou retirez-le dans les réglages du lecteur dans Music Assistant (**Unpair**) pour jouer de nouveau sans appairage.
+Si la TV perd seulement sa clé, Music Assistant refuse de jouer sur ce lecteur. Refaites alors l’appairage, ou retirez-le comme indiqué ci-dessous.
+
+**Pour retirer l’appairage**, choisissez **Unpair** dans les réglages du lecteur dans Music Assistant. La TV oublie sa clé et la musique en cours continue. Ensuite, quand l’application se reconnecte, Music Assistant peut attendre une nouvelle autorisation : si rien ne joue, relancez la configuration du lecteur dans Music Assistant et autorisez-le sans appairage.
 
 ### 2.3 Réglages
 
@@ -175,7 +177,7 @@ Dans **Réglages > Light Scene**, choisissez une scène puis cochez ses lumière
 Vous pouvez avoir **10 scènes au maximum** :
 
 - **Nouvelle scène** : un nom (saisi ou choisi dans la liste), une icône, une à huit couleurs parmi 30, une luminosité maximale (5 à 100 %), et au choix le suivi du rythme de la musique : les cinq réglages du rythme apparaissent alors, propres à cette scène. Cochez ensuite ses lumières.
-- **Scènes Home Assistant** : ajoute une scène créée dans Home Assistant, avec ses propres réglages. Seules les scènes faites uniquement de lumières sont acceptées, et toutes leurs lumières doivent être disponibles.
+- **Scènes Home Assistant** : ajoute une scène créée dans Home Assistant, avec ses propres réglages. Seules les scènes faites uniquement de lumières sont acceptées, et toutes leurs lumières doivent être disponibles. La liste ne montre que les scènes qui peuvent être ajoutées ; désactiver « Seulement les scènes à ajouter » montre aussi celles déjà ajoutées et celles qui ne peuvent pas l’être.
 - **Modifier** et **Supprimer** agissent sur la scène sélectionnée. Ambiance ne se supprime pas ; **Rétablir les scènes d’origine** fait revenir Soirée, Cinéma et Nuit.
 
 Avant d’activer une scène, la TV mémorise l’état de chaque lumière et le rétablit à la désactivation. La couleur d’une lumière éteinte au départ ne peut pas être restaurée.
@@ -207,7 +209,7 @@ L’identifiant d’un serveur n’apparaît que lorsque la TV y est connectée.
 | --- | --- |
 | **File d’attente** | Voir les titres à venir ; lire maintenant, lire ensuite, retirer, enregistrer la file |
 | **Paroles** | Paroles synchronisées quand elles sont disponibles |
-| **Découvrir** | Pour vous, favoris, titres, artistes, albums, playlists et recherche (titres, artistes, albums et playlists, dans la bibliothèque et chez vos fournisseurs de musique ; depuis Favoris, dans vos favoris seulement) . Choisir un titre, un artiste, un album ou une playlist propose : lire maintenant (remplace la file), lire ensuite, ajouter à la file, ou ajouter à une playlist (existante ou nouvelle) |
+| **Bibliothèque** | À découvrir, favoris, titres, artistes, albums, playlists et recherche (titres, artistes, albums et playlists, dans la bibliothèque et chez vos fournisseurs de musique ; depuis Favoris, dans vos favoris seulement) . Choisir un titre, un artiste, un album ou une playlist propose : lire maintenant (remplace la file), lire ensuite, ajouter à la file, ou ajouter à une playlist (existante ou nouvelle) |
 | **Enceintes** | Transférer la lecture ou grouper des lecteurs |
 | **Home Assistant** | Activer ou arrêter une scène lumineuse (grisé si Home Assistant n’est pas connecté) |
 

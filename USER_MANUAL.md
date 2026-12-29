@@ -1,6 +1,6 @@
 # Music On LAN — User manual
 
-Version 0.9.6 · Android TV
+Version 0.9.9 · Android TV
 
 Music On LAN turns your Android TV or streaming box into a player for your Music Assistant server:
 it plays the music, shows the cover and the lyrics, and controls your Home Assistant lights.
@@ -99,7 +99,9 @@ Pairing is done only once per server:
 
 **Reset configuration** keeps the pairing. **Uninstalling the application**, or clearing its data in the Android settings, deletes the key and the player identity: the TV then appears in Music Assistant as a new player, without pairing. You can pair it again and remove the old player from Music Assistant.
 
-If the TV loses only its key, Music Assistant refuses to play on this player. Pair it again, or remove the pairing in the player settings in Music Assistant (**Unpair**) to go back to playing without pairing.
+If the TV loses only its key, Music Assistant refuses to play on this player. Pair it again, or remove the pairing as described below.
+
+**To remove the pairing**, choose **Unpair** in the player settings in Music Assistant. The TV forgets its key and the music goes on. Later, when the application connects again, Music Assistant may wait for a new authorization: if nothing plays, run the setup of the player again in Music Assistant and allow it without pairing.
 
 ### 2.3 Settings
 
@@ -175,7 +177,7 @@ In **Settings > Light Scene**, choose a scene, then tick its lights. Four scenes
 You can have **10 scenes at most**:
 
 - **New scene**: a name (typed or picked from the list), an icon, one to eight of 30 colors, a maximum brightness (5 to 100%), and optionally following the rhythm of the music: the five rhythm settings then appear, specific to that scene. Then tick its lights.
-- **Home Assistant scenes**: adds a scene made in Home Assistant, with its own settings. Only scenes made of lights are accepted, and all their lights must be available.
+- **Home Assistant scenes**: adds a scene made in Home Assistant, with its own settings. Only scenes made of lights are accepted, and all their lights must be available. The list only shows the scenes that can be added; turning off “Only scenes that can be added” also shows those already added and those that cannot be.
 - **Change** and **Remove** act on the selected scene. Ambiance cannot be removed; **Restore the original scenes** brings back Party, Cinema and Night.
 
 Before a scene is turned on, the TV remembers the state of each light and restores it when the scene is turned off. The color of a light that was off at the start cannot be restored.
