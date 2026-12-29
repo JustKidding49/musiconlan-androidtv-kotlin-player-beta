@@ -1,6 +1,6 @@
 # Music On LAN — User manual
 
-Version 0.9.9 · Android TV
+Version 0.9.10 · Android TV
 
 Music On LAN turns your Android TV or streaming box into a player for your Music Assistant server:
 it plays the music, shows the cover and the lyrics, and controls your Home Assistant lights.
@@ -177,7 +177,7 @@ In **Settings > Light Scene**, choose a scene, then tick its lights. Four scenes
 You can have **10 scenes at most**:
 
 - **New scene**: a name (typed or picked from the list), an icon, one to eight of 30 colors, a maximum brightness (5 to 100%), and optionally following the rhythm of the music: the five rhythm settings then appear, specific to that scene. Then tick its lights.
-- **Home Assistant scenes**: adds a scene made in Home Assistant, with its own settings. Only scenes made of lights are accepted, and all their lights must be available. The list only shows the scenes that can be added; turning off “Only scenes that can be added” also shows those already added and those that cannot be.
+- **Home Assistant scenes**: adds a scene made in Home Assistant, with its own settings. Only scenes made of lights, and whose lights Home Assistant lists, are accepted; all their lights must be available. The list only shows the scenes that can be added; turning off “Only scenes that can be added” also shows those already added and those that cannot be.
 - **Change** and **Remove** act on the selected scene. Ambiance cannot be removed; **Restore the original scenes** brings back Party, Cinema and Night.
 
 Before a scene is turned on, the TV remembers the state of each light and restores it when the scene is turned off. The color of a light that was off at the start cannot be restored.
