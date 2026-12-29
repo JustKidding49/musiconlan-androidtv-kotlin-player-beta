@@ -1,6 +1,6 @@
 # Music On LAN: Privacy policy
 
-*Version of 2026-12-28, for Android TV.*
+*Version of 2026-12-29, for Android TV.*
 
 Music On LAN is an application for Android TV. It plays the music of **your own Music Assistant server** on your local network. This page says what the application keeps, what it sends and to whom.
 
@@ -39,7 +39,7 @@ If you send that e-mail, the developer receives your e-mail address with it. The
 | **Open-Meteo** (`open-meteo.com`, optional) | The city name you type to search, then the coordinates (about 1 km precision) of the city you choose | Weather on the clock screen. Used only if you choose a city; Home Assistant can provide the weather instead |
 | **Servers hosting cover art** | The request for each cover image, from the TV | Show covers. The addresses come from your Music Assistant server |
 
-Communications with your own servers use the address and security you configured: prefer `https://` addresses. A plain `http://` address sends your data, including your sign-in details, unencrypted over the networks it crosses. The application accepts `http://` only for an address of a home network (for Music Assistant, also of a private VPN): any other server must use `https://`.
+Communications with your own servers use the address and security you configured: prefer `https://` addresses. A plain `http://` address sends your data, including your sign-in details, unencrypted over the networks it crosses. The application accepts `http://` only for an address of a home network (for Music Assistant, also of a private VPN): any other server must use `https://`. This exception exists because many home servers have no `https` certificate. A cover may also be loaded over `http://`, even from the Internet, if your Music Assistant server gives its address in that form; that request holds no sign-in details and no access key.
 
 The application does **not** send data by itself to its developer, to Google, or to any advertiser. It has no analytics, automatic crash reporting or tracking. It does not read your contacts, camera, microphone or files.
 

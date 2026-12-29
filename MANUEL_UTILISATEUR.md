@@ -85,6 +85,22 @@ Le mot de passe sert uniquement à obtenir un jeton d’accès.
 
 Chaque TV apparaît dans Music Assistant sous un nom propre, de la forme `MoL-AndroidTV-Player_[nom de la TV]`.
 
+### Appairage avec Music Assistant (facultatif)
+
+L’application se connecte et joue normalement sans appairage. L’appairage n’améliore ni le son ni la synchronisation : il renforce la sécurité. Sans lui, la liaison est chiffrée, mais un autre appareil du réseau pourrait s’interposer entre la TV et le serveur. Avec lui, la TV et Music Assistant se reconnaissent grâce à une clé connue d’eux seuls. Il est surtout utile si vous ne faites pas confiance à tous les appareils de votre réseau.
+
+L’appairage se fait une seule fois par serveur :
+
+1. Sur la TV, ouvrez **Réglages > Aide et maintenance**. Dans la fiche **Serveur Music Assistant**, choisissez **Afficher le code**.
+2. Dans Music Assistant, relancez la configuration de ce lecteur et choisissez l’appairage (**Pair device**).
+3. Recopiez le code exactement, en entier, quand Music Assistant demande le jeton d’appairage (**pairing token**), puis choisissez **Masquer le code** sur la TV.
+
+> **Ce code, qui commence par SP:0, est un secret.** Ne le partagez pas et ne le laissez pas visible sur une photo ou une capture d’écran.
+
+**Réinitialiser la configuration** conserve l’appairage. **Désinstaller l’application**, ou effacer ses données dans les paramètres d’Android, supprime la clé et l’identité du lecteur : la TV apparaît ensuite dans Music Assistant comme un nouveau lecteur, sans appairage. Vous pouvez l’appairer de nouveau et retirer l’ancien lecteur de Music Assistant.
+
+Si la TV perd seulement sa clé, Music Assistant refuse de jouer sur ce lecteur. Refaites alors l’appairage, ou retirez-le dans les réglages du lecteur dans Music Assistant (**Unpair**) pour jouer de nouveau sans appairage.
+
 ### 2.3 Réglages
 
 Ouvrez les réglages avec le bouton en haut à droite, à côté de l’heure.

@@ -85,6 +85,22 @@ The password is only used to obtain an access token.
 
 Each TV appears in Music Assistant under its own name, in the form `MoL-AndroidTV-Player_[TV name]`.
 
+### Pairing with Music Assistant (optional)
+
+The application connects and plays normally without pairing. Pairing improves neither the sound nor the synchronization: it strengthens security. Without it, the connection is encrypted, but another device on the network could place itself between the TV and the server. With it, the TV and Music Assistant recognize each other through a key that only they know. It is mostly useful if you do not trust every device on your network.
+
+Pairing is done only once per server:
+
+1. On the TV, open **Settings > Help and maintenance**. On the **Music Assistant server** card, choose **Show pairing**.
+2. In Music Assistant, run the setup of this player again and choose pairing (**Pair device**).
+3. Copy the code exactly, in full, when Music Assistant asks for the **pairing token**, then choose **Hide pairing** on the TV.
+
+> **This code, which starts with SP:0, is a secret.** Do not share it, and do not leave it visible in a photo or a screenshot.
+
+**Reset configuration** keeps the pairing. **Uninstalling the application**, or clearing its data in the Android settings, deletes the key and the player identity: the TV then appears in Music Assistant as a new player, without pairing. You can pair it again and remove the old player from Music Assistant.
+
+If the TV loses only its key, Music Assistant refuses to play on this player. Pair it again, or remove the pairing in the player settings in Music Assistant (**Unpair**) to go back to playing without pairing.
+
 ### 2.3 Settings
 
 Open the settings with the button at the top right, next to the time.

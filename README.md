@@ -17,7 +17,7 @@ Ne publiez jamais de mot de passe, de jeton ni d'adresse de votre réseau.
 
 ## Licence
 
-GNU General Public License, version 3 uniquement (GPL-3.0-only). Voir [LICENSE](LICENSE).
-Le code source de chaque version accompagne son fichier `.apk`. Composants tiers : [THIRD_PARTY.txt](THIRD_PARTY.txt).
+© 2026 L.A.-Oasis, tous droits réservés. Vous pouvez installer et utiliser l'application sur vos appareils : voir [LICENSE](LICENSE).
+Les composants d'autres auteurs gardent leur licence : voir [THIRD_PARTY.txt](THIRD_PARTY.txt).
 
 Music On LAN est un projet indépendant, ni affilié à Music Assistant, Home Assistant ou Google, ni approuvé par eux.

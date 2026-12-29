@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Version du 28 décembre 2026, pour Android TV.*
+*Version du 29 décembre 2026, pour Android TV.*
 
 Music On LAN est une application pour Android TV. Elle lit la musique de **votre propre serveur Music Assistant**, sur votre réseau local. Cette page indique ce que l'application conserve, ce qu'elle envoie et à qui.
 
@@ -39,7 +39,7 @@ Si vous envoyez cet e-mail, le développeur reçoit avec lui votre adresse e-mai
 | **Open-Meteo** (`open-meteo.com`, facultatif) | Le nom de la ville que vous tapez pour chercher, puis les coordonnées (précision d'environ 1 km) de la ville choisie | Météo sur l'écran de l'horloge. Utilisé seulement si vous choisissez une ville ; Home Assistant peut fournir la météo à la place |
 | **Serveurs hébergeant les pochettes** | La demande de chaque image de pochette, depuis la TV | Afficher les pochettes. Les adresses viennent de votre serveur Music Assistant |
 
-Les échanges avec vos propres serveurs utilisent l'adresse et la sécurité que vous avez configurées : préférez les adresses `https://`. Une adresse en `http://` simple envoie vos données, identifiants compris, sans chiffrement sur les réseaux traversés. L'application n'accepte le `http://` que pour une adresse de réseau domestique (pour Music Assistant, aussi de VPN privé) : tout autre serveur doit être en `https://`.
+Les échanges avec vos propres serveurs utilisent l'adresse et la sécurité que vous avez configurées : préférez les adresses `https://`. Une adresse en `http://` simple envoie vos données, identifiants compris, sans chiffrement sur les réseaux traversés. L'application n'accepte le `http://` que pour une adresse de réseau domestique (pour Music Assistant, aussi de VPN privé) : tout autre serveur doit être en `https://`. Cette exception existe parce que beaucoup de serveurs domestiques n'ont pas de certificat `https`. Une pochette peut aussi être chargée en `http://`, même depuis Internet, si votre serveur Music Assistant en donne l'adresse sous cette forme ; cette demande ne contient ni identifiant ni clé d'accès.
 
 L'application n'envoie **aucune** donnée d'elle-même à son développeur, à Google ni à un annonceur. Elle n'a ni statistiques, ni rapport de plantage automatique, ni suivi. Elle ne lit ni vos contacts, ni la caméra, ni le micro, ni vos fichiers.
 

@@ -1,13 +1,20 @@
 Music On LAN for Android TV: third-party components
 ====================================================
 
-Music On LAN is licensed under GPL-3.0-only (see LICENSE.txt). The package also contains:
+Music On LAN is the property of its author, all rights reserved (see LICENSE.txt). The package also contains the
+components below, which keep their own licences:
 
 Under the Apache License 2.0 (text below)
   AndroidX WebKit 1.14.0 and the AndroidX libraries it needs (Copyright The Android Open Source Project)
   kotlinx.serialization 1.9.0 and the Kotlin standard library (Copyright JetBrains s.r.o. and Kotlin contributors)
   OkHttp 5.3.2 and Okio (Copyright Square, Inc.)
   JSpecify annotations (Copyright The JSpecify Authors)
+  TimeFilter.kt, the clock filter, uses ideas and names of the time filter of the Sendspin libraries, aiosendspin and
+  sendspin-js (Copyright Sendspin Protocol Authors). It has been changed: the estimate is computed in another way.
+
+Under the Mozilla Public License 2.0 (https://mozilla.org/MPL/2.0/)
+  The Public Suffix List, a data file that OkHttp carries (PublicSuffixDatabase.list). Its source is published at
+  https://publicsuffix.org/list/public_suffix_list.dat
 
 Under the MIT License (text below)
   X25519.kt is a port of @stablelib/x25519, Copyright (C) 2016 Dmitry Chestnykh, itself derived from

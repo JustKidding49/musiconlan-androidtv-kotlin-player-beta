@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music On LAN (Android TV): Privacy policy / Politique de confidentialité</title>
+<style>
+body{margin:0 auto;padding:1.5rem;max-width:46rem;font:1rem/1.6 system-ui,sans-serif;color:#1b1f2a;background:#fff}
+h1{font-size:1.7rem;line-height:1.25}h2{margin-top:2rem;font-size:1.25rem}
+section+section{margin-top:4rem;border-top:1px solid #b9bfcc}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem}dt{font-weight:600}dd{margin:0;overflow-wrap:anywhere}
+.table{overflow-x:auto}table{border-collapse:collapse}th,td{padding:.5rem;border:1px solid #b9bfcc;text-align:left;vertical-align:top}
+code{overflow-wrap:anywhere}a{color:#0b57d0}
+@media(prefers-color-scheme:dark){body{color:#e6e8ee;background:#12141c}a{color:#9ec1ff}th,td,section+section{border-color:#4a5060}}
+</style>
+</head>
+<body>
+<nav><a href="#en" lang="en">English</a> · <a href="#fr" lang="fr">Français</a></nav>
+<main>
+<section id="en" lang="en">
+<dl>
+<dt>Application</dt><dd>Music On LAN (Android TV)</dd>
+<dt>Developer</dt><dd>Ambroise LEMASLE</dd>
+<dt>Contact</dt><dd><a href="mailto:support.musiconlan@gmail.com">support.musiconlan@gmail.com</a></dd>
+<dt>Date</dt><dd>2026-12-29</dd>
+</dl>
+<h1>Music On LAN: Privacy policy</h1>
+<p><em>Version of 2026-12-29, for Android TV.</em></p>
+<p>Music On LAN is an application for Android TV. It plays the music of <strong>your own Music Assistant server</strong> on your local network. This page says what the application keeps, what it sends and to whom.</p>
+<p><strong>In short:</strong> the application has no account, no advertising, no analytics and no tracking. The application itself sends nothing to its developer; only you can decide to e-mail a diagnostic report. Google Play may show the developer crash and performance data, as described below. Your data stays on your TV and goes only to the servers you choose.</p>
+<h2>What stays on your TV</h2>
+<p>Stored in a private folder of the application, only readable by it:</p>
+<ul>
+<li><strong>Music Assistant server:</strong> its address and ports, the user name used to sign in, and the <strong>access token</strong> that the server gives after sign-in. Your <strong>password is not kept</strong>: it is held in a private, encrypted file only while the sign-in request is running, then erased as soon as the server answers.</li>
+<li><strong>Player identity and pairing:</strong> a key pair that identifies this TV as a player to the server, and the pairing key agreed with it.</li>
+<li><strong>Home Assistant (optional):</strong> its address and a refresh key. Your Home Assistant password is used once to sign in and is never stored.</li>
+<li><strong>Home Assistant notifications (optional, off by default):</strong> when turned on, the application reads the notifications addressed to it (identifier starting with <code>musiconlan_</code>, or the <code>musiconlan_notify</code> event) and shows them. They are held in memory only while waiting to be shown, never stored and never sent elsewhere.</li>
+<li><strong>Light scenes (optional):</strong> the scenes you create (names, lights and colors).</li>
+<li><strong>Settings:</strong> language, display style, screensaver, clock and date options, accessibility choices.</li>
+<li><strong>Technical information about the TV</strong> (model, Android version, wired or Wi-Fi connection) shown in the help and in the diagnostic report. It stays on the TV. Your Music Assistant server only receives what any player announces: the player name (with the TV name), the manufacturer of the device, the product name &quot;Android TV&quot; and the application version.</li>
+</ul>
+<p><strong>To erase it:</strong> <em>Settings &gt; Help and maintenance &gt; Reset configuration</em> erases the server address and the accesses (the player identity, the pairing and the language are kept). Uninstalling the application erases everything it stored on the TV.</p>
+<ul>
+<li><strong>Error log:</strong> the last errors and start-up events (60 lines at most), so that a crash leaves a trace. Addresses, names and keys are removed before a line is written.</li>
+</ul>
+<h2>Diagnostic report (only if you ask for it)</h2>
+<p><em>Settings &gt; Help and maintenance &gt; Diagnostic report</em> builds a report about the TV, the application, the connection to your servers (including whether the TV is wired or on Wi-Fi, without the network name, and how the audio arrived during the last playback) and its performance, and shows it to you. It holds no password, no key, no pairing code, no user name, no TV name, no light or scene name, no music title and no city; addresses are left out. The log lines are added only when the report has a point to check or an error.</p>
+<p>Nothing is sent by the application. If you choose <em>Send to developer</em>, the TV opens a temporary page on your local network, shown as a QR code: you download the report on your phone or computer and attach it to an e-mail yourself. The page closes when you leave the window, and after 10 minutes at most; the report is then forgotten by the TV. The connection to this page is not encrypted (<code>http</code>).</p>
+<p>If you send that e-mail, the developer receives your e-mail address with it. The e-mail is deleted as soon as the report has been saved from it. The report, which does not identify you, is kept without a set time limit, to fix problems.</p>
+<h2>What the application sends, and to whom</h2>
+<div class="table"><table>
+<thead><tr><th>To</th><th>What</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td><strong>Your Music Assistant server</strong> (address you enter)</td><td>Your user name and password at sign-in, then the access token; player commands; the audio connection (Sendspin); the player name, which starts with <code>MoL-AndroidTV-Player_</code> followed by the TV name</td><td>Sign in, browse and play your music</td></tr>
+<tr><td><strong>Your Home Assistant server</strong> (optional, address you enter)</td><td>Your sign-in, then the refresh key; light and weather requests; if notifications are on, a permanent connection that reads them</td><td>Light scenes, weather and notifications</td></tr>
+<tr><td><strong>Open-Meteo</strong> (<code>open-meteo.com</code>, optional)</td><td>The city name you type to search, then the coordinates (about 1 km precision) of the city you choose</td><td>Weather on the clock screen. Used only if you choose a city; Home Assistant can provide the weather instead</td></tr>
+<tr><td><strong>Servers hosting cover art</strong></td><td>The request for each cover image, from the TV</td><td>Show covers. The addresses come from your Music Assistant server</td></tr>
+</tbody>
+</table></div>
+<p>Communications with your own servers use the address and security you configured: prefer <code>https://</code> addresses. A plain <code>http://</code> address sends your data, including your sign-in details, unencrypted over the networks it crosses. The application accepts <code>http://</code> only for an address of a home network (for Music Assistant, also of a private VPN): any other server must use <code>https://</code>. This exception exists because many home servers have no <code>https</code> certificate. A cover may also be loaded over <code>http://</code>, even from the Internet, if your Music Assistant server gives its address in that form; that request holds no sign-in details and no access key.</p>
+<p>The application does <strong>not</strong> send data by itself to its developer, to Google, or to any advertiser. It has no analytics, automatic crash reporting or tracking. It does not read your contacts, camera, microphone or files.</p>
+<p>Android, the Google Play Store and the web component of Android are provided by Google and follow its own privacy rules. If you agreed in Android to share usage and diagnostics data, Google collects information about crashes and performance. In Google Play, the developer can see statistics and crash reports, which show for example the device model, the Android version and the country.</p>
+<h2>Music and content</h2>
+<p>The application plays what <strong>your</strong> Music Assistant server provides. It hosts no music. The streaming services, their accounts and their terms are those you configured in Music Assistant.</p>
+<h2>Local network</h2>
+<p>To find your server, the application can search your local network (mDNS). It also opens a local audio connection used to send sound to the TV's player. Both stay on your network.</p>
+<h2>Children</h2>
+<p>The application is a general-purpose music player and does not knowingly collect data about children.</p>
+<h2>Your rights and contact</h2>
+<p>The developer holds no account and no personal data about you: an e-mail you send with a report is deleted once the report is saved. You control your data from the TV (reset) and from your own servers. For a question about this policy, contact the developer through the project page: <a href="https://github.com/JustKidding49/Music-On-Lan">https://github.com/JustKidding49/Music-On-Lan</a>.</p>
+<h2>Changes</h2>
+<p>If the application's data use changes, this policy is updated before the new version is released, with a new date.</p>
+</section>
+<section id="fr" lang="fr">
+<dl>
+<dt>Application</dt><dd>Music On LAN (Android TV)</dd>
+<dt>Développeur</dt><dd>Ambroise LEMASLE</dd>
+<dt>Contact</dt><dd><a href="mailto:support.musiconlan@gmail.com">support.musiconlan@gmail.com</a></dd>
+<dt>Date</dt><dd>29 décembre 2026</dd>
+</dl>
+<h1>Politique de confidentialité</h1>
+<p><em>Version du 29 décembre 2026, pour Android TV.</em></p>
+<p>Music On LAN est une application pour Android TV. Elle lit la musique de <strong>votre propre serveur Music Assistant</strong>, sur votre réseau local. Cette page indique ce que l'application conserve, ce qu'elle envoie et à qui.</p>
+<p><strong>En résumé :</strong> l'application n'a ni compte, ni publicité, ni statistiques, ni suivi. Elle n'envoie elle-même rien à son développeur ; vous seul pouvez décider de lui envoyer un rapport de diagnostic par e-mail. Google Play peut lui montrer des données de plantage et de performance, comme indiqué plus bas. Vos données restent sur votre TV et ne vont que vers les serveurs que vous choisissez.</p>
+<h2>Ce qui reste sur votre TV</h2>
+<p>Conservé dans un dossier privé de l'application, lisible par elle seule :</p>
+<ul>
+<li><strong>Serveur Music Assistant :</strong> son adresse et ses ports, l'identifiant utilisé pour se connecter et le <strong>jeton d'accès</strong> donné par le serveur après la connexion. Votre <strong>mot de passe n'est pas conservé</strong> : il reste dans un fichier privé et chiffré le temps de la requête de connexion, puis il est effacé dès que le serveur répond.</li>
+<li><strong>Identité du lecteur et appairage :</strong> une paire de clés qui identifie cette TV comme lecteur auprès du serveur, et la clé d'appairage convenue avec lui.</li>
+<li><strong>Home Assistant (facultatif) :</strong> son adresse et une clé de renouvellement. Votre mot de passe Home Assistant sert une fois à se connecter et n'est jamais conservé.</li>
+<li><strong>Notifications de Home Assistant (facultatif, désactivé au départ) :</strong> une fois l’option activée, l’application lit les notifications qui lui sont adressées (identifiant commençant par <code>musiconlan_</code>, ou événement <code>musiconlan_notify</code>) et les affiche. Elles ne restent en mémoire que le temps d’être affichées, ne sont jamais enregistrées ni envoyées ailleurs.</li>
+<li><strong>Scènes lumineuses (facultatif) :</strong> les scènes que vous créez (noms, lumières et couleurs).</li>
+<li><strong>Réglages :</strong> langue, style d'affichage, veille, options de l'horloge et de la date, choix d'accessibilité.</li>
+<li><strong>Informations techniques sur la TV</strong> (modèle, version d'Android, liaison filaire ou Wi-Fi) affichées dans l'aide et dans le rapport de diagnostic. Elles restent sur la TV. Votre serveur Music Assistant reçoit seulement ce que tout lecteur annonce : le nom du lecteur (avec le nom de la TV), le fabricant de l'appareil, le nom de produit « Android TV » et la version de l'application.</li>
+</ul>
+<p><strong>Pour effacer :</strong> <em>Réglages &gt; Aide et maintenance &gt; Réinitialiser la configuration</em> efface l'adresse du serveur et les accès (l'identité du lecteur, l'appairage et la langue sont conservés). Désinstaller l'application efface tout ce qu'elle a enregistré sur la TV.</p>
+<ul>
+<li><strong>Journal d'erreurs :</strong> les dernières erreurs et les événements de démarrage (60 lignes au plus), pour qu'un plantage laisse une trace. Les adresses, les noms et les clés sont retirés avant l'écriture.</li>
+</ul>
+<h2>Rapport de diagnostic (seulement si vous le demandez)</h2>
+<p><em>Réglages &gt; Aide et maintenance &gt; Rapport de diagnostic</em> établit un rapport sur la TV, l'application, la liaison avec vos serveurs (dont filaire ou Wi-Fi, sans le nom du réseau, et comment le son est arrivé pendant la dernière lecture) et ses performances, et vous le montre. Il ne contient ni mot de passe, ni clé, ni code d'appairage, ni identifiant, ni nom de la TV, ni nom de lumière ou de scène, ni titre de musique, ni ville ; les adresses sont absentes. Les lignes du journal ne sont ajoutées que si le rapport a un point à vérifier ou une erreur.</p>
+<p>L'application n'envoie rien. Si vous choisissez <em>Envoyer au développeur</em>, la TV ouvre une page temporaire sur votre réseau local, présentée par un code QR : vous téléchargez le rapport sur votre téléphone ou votre ordinateur et vous le joignez vous-même à un e-mail. La page se ferme quand vous quittez la fenêtre, et au plus tard après 10 minutes ; la TV oublie alors le rapport. La liaison avec cette page n'est pas chiffrée (<code>http</code>).</p>
+<p>Si vous envoyez cet e-mail, le développeur reçoit avec lui votre adresse e-mail. L'e-mail est supprimé dès que le rapport en a été enregistré. Le rapport, qui ne vous identifie pas, est conservé sans durée limite, pour corriger les problèmes.</p>
+<h2>Ce que l'application envoie, et à qui</h2>
+<div class="table"><table>
+<thead><tr><th>Vers</th><th>Quoi</th><th>Pourquoi</th></tr></thead>
+<tbody>
+<tr><td><strong>Votre serveur Music Assistant</strong> (adresse saisie par vous)</td><td>Identifiant et mot de passe à la connexion, puis le jeton d'accès ; commandes du lecteur ; la liaison audio (Sendspin) ; le nom du lecteur, qui commence par <code>MoL-AndroidTV-Player_</code> suivi du nom de la TV</td><td>Se connecter, parcourir et lire votre musique</td></tr>
+<tr><td><strong>Votre serveur Home Assistant</strong> (facultatif, adresse saisie par vous)</td><td>Votre connexion, puis la clé de renouvellement ; demandes de lumières et de météo ; si les notifications sont activées, une liaison permanente qui les lit</td><td>Scènes lumineuses, météo et notifications</td></tr>
+<tr><td><strong>Open-Meteo</strong> (<code>open-meteo.com</code>, facultatif)</td><td>Le nom de la ville que vous tapez pour chercher, puis les coordonnées (précision d'environ 1 km) de la ville choisie</td><td>Météo sur l'écran de l'horloge. Utilisé seulement si vous choisissez une ville ; Home Assistant peut fournir la météo à la place</td></tr>
+<tr><td><strong>Serveurs hébergeant les pochettes</strong></td><td>La demande de chaque image de pochette, depuis la TV</td><td>Afficher les pochettes. Les adresses viennent de votre serveur Music Assistant</td></tr>
+</tbody>
+</table></div>
+<p>Les échanges avec vos propres serveurs utilisent l'adresse et la sécurité que vous avez configurées : préférez les adresses <code>https://</code>. Une adresse en <code>http://</code> simple envoie vos données, identifiants compris, sans chiffrement sur les réseaux traversés. L'application n'accepte le <code>http://</code> que pour une adresse de réseau domestique (pour Music Assistant, aussi de VPN privé) : tout autre serveur doit être en <code>https://</code>. Cette exception existe parce que beaucoup de serveurs domestiques n'ont pas de certificat <code>https</code>. Une pochette peut aussi être chargée en <code>http://</code>, même depuis Internet, si votre serveur Music Assistant en donne l'adresse sous cette forme ; cette demande ne contient ni identifiant ni clé d'accès.</p>
+<p>L'application n'envoie <strong>aucune</strong> donnée d'elle-même à son développeur, à Google ni à un annonceur. Elle n'a ni statistiques, ni rapport de plantage automatique, ni suivi. Elle ne lit ni vos contacts, ni la caméra, ni le micro, ni vos fichiers.</p>
+<p>Android, le Google Play Store et le composant web d'Android sont fournis par Google et suivent ses propres règles de confidentialité. Si vous avez accepté dans Android de partager les données d'utilisation et de diagnostic, Google recueille des informations sur les plantages et les performances. Le développeur peut consulter dans Google Play des statistiques et des rapports de plantage, qui indiquent par exemple le modèle d'appareil, la version d'Android et le pays.</p>
+<h2>Musique et contenus</h2>
+<p>L'application lit ce que <strong>votre</strong> serveur Music Assistant fournit. Elle n'héberge aucune musique. Les services de streaming, leurs comptes et leurs conditions sont ceux que vous avez configurés dans Music Assistant.</p>
+<h2>Réseau local</h2>
+<p>Pour trouver votre serveur, l'application peut chercher sur votre réseau local (mDNS). Elle ouvre aussi une liaison audio locale qui envoie le son vers le lecteur de la TV. Les deux restent sur votre réseau.</p>
+<h2>Enfants</h2>
+<p>L'application est un lecteur de musique généraliste et ne collecte pas sciemment de données sur les enfants.</p>
+<h2>Vos droits et contact</h2>
+<p>Le développeur ne détient ni compte ni donnée personnelle sur vous : un e-mail que vous envoyez avec un rapport est supprimé une fois le rapport enregistré. Vous gardez la main depuis la TV (réinitialisation) et depuis vos propres serveurs. Pour une question sur cette politique, contactez le développeur via la page du projet : <a href="https://github.com/JustKidding49/Music-On-Lan">https://github.com/JustKidding49/Music-On-Lan</a>.</p>
+<h2>Modifications</h2>
+<p>Si l'usage des données change, cette politique est mise à jour avant la publication de la nouvelle version, avec une nouvelle date.</p>
+</section>
+</main>
+</body>
+</html>
